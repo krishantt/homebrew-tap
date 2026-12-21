@@ -3,7 +3,9 @@
 [TailDeck](https://github.com/krishantt/taildeck) connects multiple Tailscale and Headscale networks from the macOS menu bar. Requires Apple silicon and macOS 14 or later.
 
 ```sh
+# On older Homebrew versions without brew trust, skip the trust command.
 brew tap krishantt/tap
+brew trust --cask krishantt/tap/taildeck
 brew install --cask krishantt/tap/taildeck
 open -a TailDeck
 ```
