@@ -1,6 +1,6 @@
 cask "taildeck" do
-  version "0.2.2"
-  sha256 "8d49b1981bc61168d266885ddc6b9ea905937c5e0633044a6ea42728902533a1"
+  version "0.3.0"
+  sha256 "3913d18513b6b63253cad76e6337922b9e879e93ffa1a02df1a99e9d8757a7d9"
 
   url "https://github.com/krishantt/taildeck/releases/download/v#{version}/TailDeck-#{version}.pkg"
   name "TailDeck"
