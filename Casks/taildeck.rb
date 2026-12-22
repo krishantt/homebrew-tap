@@ -1,6 +1,6 @@
 cask "taildeck" do
-  version "0.1.1"
-  sha256 "6e66f35bc76fd3e38271708834921b586fecac6e8139120baf07b7832653c7c0"
+  version "0.2.0"
+  sha256 "b7846c2c59824f9e8d4c155f05668f7196a6dec625a0b432fc9fdd13e342e115"
 
   url "https://github.com/krishantt/taildeck/releases/download/v#{version}/TailDeck-#{version}.pkg"
   name "TailDeck"
@@ -12,9 +12,9 @@ cask "taildeck" do
 
   pkg "TailDeck-#{version}.pkg"
 
-  uninstall quit:   "local.taildeck.app",
+  uninstall quit:   "np.com.krishant.taildeck",
             script: {
-              executable: "/Library/PrivilegedHelperTools/local.taildeck.uninstall",
+              executable: "/Library/PrivilegedHelperTools/np.com.krishant.taildeck.uninstall",
               sudo:       true,
             }
 
